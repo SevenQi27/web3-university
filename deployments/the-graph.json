@@ -1,0 +1,10 @@
+{
+  "studioUrl": "https://thegraph.com/studio/subgraph/web-3-university-sepolia",
+  "slug": "web-3-university-sepolia",
+  "network": "sepolia",
+  "version": "v0.1.0",
+  "queryUrl": "https://api.studio.thegraph.com/query/1757720/web-3-university-sepolia/v0.1.0",
+  "ipfsCid": "QmYiMe1fokA3Qvhi18w1xUoTbaas8uYcD6tMGGEXr6wTuN",
+  "verifiedIndexedBlock": 11471795,
+  "hasIndexingErrors": false
+}

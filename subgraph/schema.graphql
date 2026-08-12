@@ -1,0 +1,61 @@
+type Course @entity(immutable: false) {
+  id: ID!
+  onchainId: BigInt!
+  publisher: Bytes!
+  price: BigInt!
+  title: String!
+  status: Int!
+  createdAt: BigInt!
+  updatedAt: BigInt!
+  transactionHash: Bytes!
+  purchases: [Purchase!]! @derivedFrom(field: "course")
+  comments: [Comment!]! @derivedFrom(field: "course")
+  completions: [Completion!]! @derivedFrom(field: "course")
+}
+
+type Purchase @entity(immutable: false) {
+  id: ID!
+  course: Course!
+  buyer: Bytes!
+  publisher: Bytes!
+  paidAmount: BigInt!
+  purchasedAt: BigInt!
+  transactionHash: Bytes!
+}
+
+type Comment @entity(immutable: true) {
+  id: ID!
+  course: Course!
+  commentId: BigInt!
+  author: Bytes!
+  content: String!
+  createdAt: BigInt!
+  transactionHash: Bytes!
+}
+
+type Completion @entity(immutable: true) {
+  id: ID!
+  course: Course!
+  student: Bytes!
+  certificateTokenId: BigInt!
+  completedAt: BigInt!
+  transactionHash: Bytes!
+}
+
+type User @entity(immutable: false) {
+  id: ID!
+  account: Bytes!
+  username: String!
+  updatedAt: BigInt!
+  transactionHash: Bytes!
+}
+
+type PublisherApplication @entity(immutable: false) {
+  id: ID!
+  applicant: Bytes!
+  approved: Boolean!
+  requestedAt: BigInt!
+  approvedAt: BigInt
+  approvedBy: Bytes
+  transactionHash: Bytes!
+}

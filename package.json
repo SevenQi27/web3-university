@@ -1,0 +1,38 @@
+{
+  "name": "web3-university",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat ignition deploy ignition/modules/Web3University.ts --network sepolia",
+    "deploy:sepolia:resume": "hardhat --build-profile production --network sepolia run scripts/resume-serialized-deployment.ts",
+    "deploy:sepolia:verify": "hardhat ignition deploy ignition/modules/Web3University.ts --network sepolia --verify",
+    "verify:sepolia:live": "node scripts/verify-live-deployment.mjs",
+    "network:status": "hardhat run scripts/network-status.ts --network sepolia",
+    "uniswap:create": "hardhat run scripts/create-uniswap-pools.ts --network sepolia",
+    "uniswap:status": "node scripts/uniswap-status.mjs",
+    "configure:deployment": "node scripts/apply-deployment-config.mjs",
+    "aws:deploy": "npm run frontend:build && node scripts/deploy-amplify.mjs",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "subgraph:codegen": "npm --prefix subgraph run codegen",
+    "subgraph:build": "npm --prefix subgraph run build",
+    "subgraph:query": "node scripts/query-subgraph.mjs",
+    "check": "npm test && npm run frontend:build && npm run subgraph:build"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.5.0",
+    "@openzeppelin/contracts": "^5.4.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.8",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@nomicfoundation/hardhat-verify": "^3.0.12",
+    "@types/node": "^22.20.1",
+    "hardhat": "^3.12.0",
+    "typescript": "~6.0.3",
+    "viem": "^2.55.10"
+  }
+}

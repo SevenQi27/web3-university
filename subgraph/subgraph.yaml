@@ -1,0 +1,45 @@
+specVersion: 1.2.0
+indexerHints:
+  prune: auto
+schema:
+  file: ./schema.graphql
+dataSources:
+  - kind: ethereum
+    name: Web3University
+    network: sepolia
+    source:
+      address: "0xcED535CC84032090E2391Cf702312AE6005a552C"
+      abi: Web3University
+      startBlock: 11471369
+    mapping:
+      kind: ethereum/events
+      apiVersion: 0.0.9
+      language: wasm/assemblyscript
+      entities:
+        - Course
+        - Purchase
+        - Comment
+        - Completion
+        - User
+        - PublisherApplication
+      abis:
+        - name: Web3University
+          file: ./abis/Web3University.json
+      eventHandlers:
+        - event: PublisherRequested(indexed address)
+          handler: handlePublisherRequested
+        - event: PublisherApproved(indexed address,indexed address)
+          handler: handlePublisherApproved
+        - event: CourseRequested(indexed uint256,indexed address,uint256,string)
+          handler: handleCourseRequested
+        - event: CourseStatusChanged(indexed uint256,uint8,indexed address)
+          handler: handleCourseStatusChanged
+        - event: CoursePurchased(indexed uint256,indexed address,indexed address,uint256,uint256)
+          handler: handleCoursePurchased
+        - event: CommentAdded(indexed uint256,indexed uint256,indexed address,string,uint256)
+          handler: handleCommentAdded
+        - event: CourseCompleted(indexed uint256,indexed address,indexed uint256,uint256)
+          handler: handleCourseCompleted
+        - event: UsernameChanged(indexed address,string)
+          handler: handleUsernameChanged
+      file: ./src/mapping.ts

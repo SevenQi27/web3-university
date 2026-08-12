@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs><linearGradient id="b" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#16102d"/><stop offset="1" stop-color="#34205d"/></linearGradient></defs>
+  <rect width="1200" height="800" rx="36" fill="url(#b)"/>
+  <rect x="34" y="34" width="1132" height="732" rx="24" fill="none" stroke="#c6a8ff" stroke-width="4"/>
+  <circle cx="600" cy="230" r="82" fill="#221645" stroke="#d1bcff" stroke-width="5"/>
+  <path d="m600 172 52 29v58l-52 29-52-29v-58zm0 25-30 17 30 17 30-17zm-34 36v16l25 14v-16zm68 0-25 14v16l25-14z" fill="#d1bcff"/>
+  <text x="600" y="375" fill="#faf8ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700">COURSE CERTIFICATE</text>
+  <text x="600" y="442" fill="#d1bcff" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" letter-spacing="6">WEB3 UNIVERSITY</text>
+  <line x1="250" x2="950" y1="494" y2="494" stroke="#745a9e"/>
+  <text x="600" y="558" fill="#eee8fa" text-anchor="middle" font-family="Arial, sans-serif" font-size="32">DeFi and Uniswap Liquidity</text>
+  <text x="600" y="628" fill="#ad9bc8" text-anchor="middle" font-family="Arial, sans-serif" font-size="21">Verified on Sepolia · Minted as ERC-721</text>
+</svg>

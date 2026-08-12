@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#071d17"/><stop offset="1" stop-color="#123b2e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#e7c56a"/><stop offset="1" stop-color="#fff0a8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+  <rect x="34" y="34" width="1132" height="732" rx="24" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="600" cy="236" r="84" fill="#0f2e25" stroke="#72e5b5" stroke-width="5"/>
+  <path d="M600 177 550 205v61l50 28 50-28v-61zm0 18 32 18-32 18-32-18zm-35 33 27 15v31l-27-16zm70 0v30l-27 16v-31z" fill="#72e5b5"/>
+  <text x="600" y="375" fill="#f7f5ed" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700">COURSE CERTIFICATE</text>
+  <text x="600" y="442" fill="#e7c56a" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" letter-spacing="6">WEB3 UNIVERSITY</text>
+  <line x1="250" x2="950" y1="494" y2="494" stroke="#477767"/>
+  <text x="600" y="558" fill="#d7e6df" text-anchor="middle" font-family="Arial, sans-serif" font-size="32">Solidity Smart Contract Fundamentals</text>
+  <text x="600" y="628" fill="#86ad9e" text-anchor="middle" font-family="Arial, sans-serif" font-size="21">Verified on Sepolia · Minted as ERC-721</text>
+</svg>

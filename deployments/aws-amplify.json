@@ -1,0 +1,15 @@
+{
+  "appId": "d2hyi7q7p2mj50",
+  "appName": "web3-university",
+  "branch": "main",
+  "region": "us-east-1",
+  "url": "https://main.d2hyi7q7p2mj50.amplifyapp.com",
+  "initialJobId": "1",
+  "initialJobStatus": "SUCCEED",
+  "configuredJobId": "2",
+  "configuredJobStatus": "SUCCEED",
+  "configuredAt": "2026-08-12T15:10:55+08:00",
+  "subgraphJobId": "3",
+  "subgraphJobStatus": "SUCCEED",
+  "subgraphDeployedAt": "2026-08-12T15:43:24+08:00"
+}
